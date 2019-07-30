@@ -1,0 +1,3 @@
+Welcome to the Restaurant-REST-Voting-System wiki!
+
+All rest api info you can find here. Also, take a look at [postman project](https://www.getpostman.com/collections/3e92cc8f53c7df7f1286).
