@@ -10,7 +10,7 @@ All rest api info you can find here. Also, take a look at [postman project](http
 
 On all pages replace `{URL}` with your url to main page.
 
-By default it `https://localhost:8080/voter`
+By default it `http://localhost:8080/voter/`
 
 # Users
 
