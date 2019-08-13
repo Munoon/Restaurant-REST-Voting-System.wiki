@@ -14,5 +14,6 @@ Update Info | PUT | {URL}/profile | *Update body*
     "password": "easyPass",
     "registered": "2019-07-30T19:00",
     "enabled": true,
-    "roles": ["ROLE_ADMIN"]}
+    "roles": ["ROLE_ADMIN"]
+}
 ```
