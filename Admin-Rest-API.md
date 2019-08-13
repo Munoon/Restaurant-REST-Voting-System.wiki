@@ -19,7 +19,8 @@ Get User By Email | GET | {URL}/admin/users/by?email={USER_EMAIL} | -
     "password": "newPass",
     "registered": "2019-07-30T19:00",
     "enabled": true,
-    "roles": ["ROLE_USER"]}
+    "roles": ["ROLE_USER"]
+}
 ```
 
 ### Update Body
@@ -31,5 +32,6 @@ Get User By Email | GET | {URL}/admin/users/by?email={USER_EMAIL} | -
     "password": "easyPass",
     "registered": "2019-07-19:00",
     "enabled": true,
-    "roles": ["ROLE_ADMIN"]}
+    "roles": ["ROLE_ADMIN"]
+}
 ```
