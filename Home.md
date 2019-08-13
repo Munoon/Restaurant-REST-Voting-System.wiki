@@ -5,3 +5,19 @@ All rest api info you can find here. Also, take a look at [postman project](http
 * [How To Launch](https://github.com/Munoon/Restaurant-REST-Voting-System/wiki/How-To-Launch)
 * [Admin Rest API](https://github.com/Munoon/Restaurant-REST-Voting-System/wiki/Admin)
 * [Profile Rest API](https://github.com/Munoon/Restaurant-REST-Voting-System/wiki/Profile)
+
+***
+
+On all pages replace `{URL}` with your url to main page.
+
+By default it `https://localhost:8080/voter`
+
+# Users
+
+After start available 3 users
+
+Username | Password | Role
+-------- | -------- | ----
+admin@gmail.com | easyPass | ADMIN
+vasya@gmail.com | VasyaTheBest | USER
+petr@gmail.com | PertHasStrongPass123 | USER
