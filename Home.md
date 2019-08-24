@@ -14,7 +14,7 @@ By default it `http://localhost:8080/voter/`
 
 # Users
 
-After start available 3 users
+After start available 2 users
 
 Username | Password | Role
 -------- | -------- | ----
