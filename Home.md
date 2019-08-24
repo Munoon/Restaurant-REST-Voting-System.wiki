@@ -18,6 +18,5 @@ After start available 3 users
 
 Username | Password | Role
 -------- | -------- | ----
-admin@gmail.com | easyPass | ADMIN
-vasya@gmail.com | VasyaTheBest | USER
-petr@gmail.com | PertHasStrongPass123 | USER
+admin@gmail.com | admin | ADMIN
+user@gmail.com | user | USER
